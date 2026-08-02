@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía Interactiva: Compliance & Valores Anticorrupción</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0b0f17;
+            color: #f1f5f9;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card-hover:hover {
+            transform: translateY(-5px) scale(1.01);
+            border-color: rgba(56, 189, 248, 0.4);
+            box-shadow: 0 20px 30px -10px rgba(14, 165, 233, 0.15);
+        }
+        .glow-cyan {
+            box-shadow: 0 0 25px -5px rgba(6, 182, 212, 0.3);
+        }
+        .glow-emerald {
+            box-shadow: 0 0 25px -5px rgba(16, 185, 129, 0.3);
+        }
+        .glow-purple {
+            box-shadow: 0 0 25px -5px rgba(168, 85, 247, 0.3);
+        }
+        .gradient-text-cyan {
+            background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gradient-text-gold {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 0.8; }
+        }
+        .animate-pulse-glow {
+            animation: pulseGlow 4s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen pb-16 selection:bg-cyan-500 selection:text-slate-900">
+
+    <!-- Background Atmospheric Glows -->
+    <div class="fixed top-20 left-1/4 w-96 h-96 bg-cyan-600/10 rounded-full blur-3xl pointer-events-none animate-pulse-glow"></div>
+    <div class="fixed bottom-20 right-1/4 w-96 h-96 bg-emerald-600/10 rounded-full blur-3xl pointer-events-none animate-pulse-glow" style="animation-delay: 2s;"></div>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 pt-8 space-y-16 relative z-10">
+
+        <!-- Hero Title Banner -->
+        <section class="text-center space-y-4 max-w-4xl mx-auto pt-4">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900 border border-cyan-500/30 text-cyan-400 text-xs font-bold tracking-widest uppercase">
+                <i class="fa-solid fa-graduation-cap text-sm"></i> Univ. Externado · Compliance Sectorial · Grupo A
+            </div>
+            <h2 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">
+                De la <span class="gradient-text-gold">Teoría Ética</span> a los <span class="gradient-text-cyan">Controles Reales</span>
+            </h2>
+            <p class="text-slate-400 text-lg sm:text-xl font-light">
+                Cómo los valores constitucionales se transforman en escudos anticorrupción efectivos.
+            </p>
+        </section>
+
+        <!-- INTERSECCIÓN: ÉTICA, MORAL, VALORES Y NORMA -->
+        <section id="interseccion" class="scroll-mt-24">
+            <div class="flex items-center gap-3 mb-6">
+                <h3 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-diagram-project text-amber-400"></i> La Intersección: Ética, Moral, Valores y Norma
+                </h3>
+            </div>
+
+            <!-- 4-Layer Diagram -->
+            <div class="glass-card p-6 md:p-8 rounded-3xl relative">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4 relative z-10">
+
+                    <!-- Node 1: Ética -->
+                    <div class="bg-slate-900/90 border border-blue-500/30 p-5 rounded-2xl text-center space-y-2 hover:border-blue-500 transition">
+                        <div class="w-10 h-10 mx-auto rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold text-sm">1</div>
+                        <h5 class="font-bold text-white text-sm">Ética</h5>
+                        <p class="text-[11px] text-slate-400">Reflexión racional e individual sobre lo correcto: el "por qué" detrás de una decisión.</p>
+                    </div>
+
+                    <!-- Node 2: Moral -->
+                    <div class="bg-slate-900/90 border border-purple-500/30 p-5 rounded-2xl text-center space-y-2 hover:border-purple-500 transition">
+                        <div class="w-10 h-10 mx-auto rounded-full bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold text-sm">2</div>
+                        <h5 class="font-bold text-white text-sm">Moral</h5>
+                        <p class="text-[11px] text-slate-400">Consenso social sobre lo bueno y lo malo: costumbres compartidas por una comunidad.</p>
+                    </div>
+
+                    <!-- Node 3: Valores -->
+                    <div class="bg-slate-900/90 border border-cyan-500/30 p-5 rounded-2xl text-center space-y-2 hover:border-cyan-500 transition">
+                        <div class="w-10 h-10 mx-auto rounded-full bg-cyan-500/20 text-cyan-400 flex items-center justify-center font-bold text-sm">3</div>
+                        <h5 class="font-bold text-white text-sm">Valores</h5>
+                        <p class="text-[11px] text-slate-400">Institucionalización de la ética y la moral en criterios rectores: integridad, transparencia, legalidad.</p>
+                    </div>
+
+                    <!-- Node 4: Norma -->
+                    <div class="bg-slate-900/90 border border-amber-500/30 p-5 rounded-2xl text-center space-y-2 hover:border-amber-500 transition glow-emerald">
+                        <div class="w-10 h-10 mx-auto rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-sm">4</div>
+                        <h5 class="font-bold text-white text-sm">Norma</h5>
+                        <p class="text-[11px] text-slate-400">Positivización jurídica y coactiva: Constitución, leyes e ISO que exigen consecuencias verificables.</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Convergence Insight -->
+            <div class="mt-6 glass-card p-5 rounded-2xl border border-emerald-500/30 flex flex-col sm:flex-row items-center gap-4 bg-gradient-to-r from-emerald-950/30 to-slate-900">
+                <div class="p-3 bg-emerald-500/20 text-emerald-400 rounded-xl text-2xl">
+                    <i class="fa-solid fa-circle-nodes"></i>
+                </div>
+                <div class="text-sm">
+                    <strong class="text-emerald-300 block mb-1">El punto de quiebre del compliance:</strong>
+                    <span class="text-slate-300">Cuando estas cuatro capas se alinean, surgen controles anticorrupción efectivos y auditables. Cuando la norma se impone sin valores interiorizados, o los valores se declaran sin respaldo jurídico exigible, el resultado es <strong>cumplimiento aparente</strong>: políticas en el papel que no resisten una auditoría.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- MINUTO 1: LA PREMISA DISRUPTIVA -->
+        <section id="min1" class="scroll-mt-24">
+            <div class="flex items-center gap-3 mb-6">
+                <h3 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-lightbulb text-cyan-400"></i> La Premisa Central: El Cambio de Paradigma
+                </h3>
+            </div>
+
+            <!-- Comparative Visual Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Myth Card -->
+                <div class="glass-card p-6 rounded-2xl border-l-4 border-l-rose-500 relative overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 text-rose-500/10 text-9xl font-black">✕</div>
+                    <div class="flex items-center gap-3 text-rose-400 font-bold mb-3 text-sm tracking-wide uppercase">
+                        <i class="fa-solid fa-circle-xmark text-xl"></i> El Mito Frecuente
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">"Los valores son solo un discurso institucional"</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Creer que la ética es solo una declaración decorativa en la pared o un manual que nadie lee. Esto produce un <strong class="text-rose-300">cumplimiento de papel</strong> inservible ante auditorías o investigaciones penales.
+                    </p>
+                </div>
+
+                <!-- Reality Card -->
+                <div class="glass-card p-6 rounded-2xl border-l-4 border-l-emerald-500 relative overflow-hidden glow-emerald">
+                    <div class="absolute -right-6 -bottom-6 text-emerald-500/10 text-9xl font-black">✓</div>
+                    <div class="flex items-center gap-3 text-emerald-400 font-bold mb-3 text-sm tracking-wide uppercase">
+                        <i class="fa-solid fa-shield-halved text-xl"></i> La Realidad Operativa (Art. 209 C.P.)
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">"Los valores son HERRAMIENTAS TÉCNICAS"</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Son <strong class="text-emerald-300">criterios normativos y de gestión del riesgo</strong>. Permiten prevenir sobornos, direccionamiento de contratos y sobrecostos mediante evidencia verificable (Leyes 1778/2016 y 2195/2022).
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Real Case: COVID-19 -->
+            <div class="mt-6 glass-card p-5 rounded-2xl border border-rose-500/30 flex flex-col sm:flex-row items-center gap-4 bg-gradient-to-r from-rose-950/30 to-slate-900">
+                <div class="p-3 bg-rose-500/20 text-rose-400 rounded-xl text-2xl">
+                    <i class="fa-solid fa-notes-medical"></i>
+                </div>
+                <div class="text-sm">
+                    <strong class="text-rose-300 block mb-1">Caso real — Pandemia COVID-19:</strong>
+                    <span class="text-slate-300">Organismos de control identificaron sobrecostos en insumos médicos en varias entidades territoriales: la falta de transparencia e integridad generó pagos muy por encima del precio de mercado, incluso en emergencia sanitaria.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- MINUTO 2: LOS 6 VALORES PREVENTIVOS -->
+        <section id="min2" class="scroll-mt-24">
+            <div class="flex items-center gap-3 mb-6">
+                <h3 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-cubes text-emerald-400"></i> Los 6 Valores Rectores y su Impacto Técnico
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                
+                <!-- Valor 1: Integridad -->
+                <div class="glass-card glass-card-hover p-5 rounded-2xl space-y-3 relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/20 border border-blue-500/40 text-blue-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-lg font-bold text-white">1. Integridad</h4>
+                        <span class="text-[10px] bg-blue-500/20 text-blue-300 font-bold px-2 py-0.5 rounded">Prevención</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Frena el abuso de poder exigiendo <strong>coherencia total</strong> entre el discurso y la conducta real. Elimina el cumplimiento aparente.
+                    </p>
+                </div>
+
+                <!-- Valor 2: Transparencia -->
+                <div class="glass-card glass-card-hover p-5 rounded-2xl space-y-3 relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-500/20 border border-cyan-500/40 text-cyan-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-lg font-bold text-white">2. Transparencia</h4>
+                        <span class="text-[10px] bg-cyan-500/20 text-cyan-300 font-bold px-2 py-0.5 rounded">Información</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Elimina las asimetrías de información. No es solo publicar datos, es generar <strong>evidencia útil e inalterable</strong>.
+                    </p>
+                </div>
+
+                <!-- Valor 3: Imparcialidad -->
+                <div class="glass-card glass-card-hover p-5 rounded-2xl space-y-3 relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-purple-500/20 border border-purple-500/40 text-purple-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-lg font-bold text-white">3. Imparcialidad</h4>
+                        <span class="text-[10px] bg-purple-500/20 text-purple-300 font-bold px-2 py-0.5 rounded">Equidad</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Anula el amiguismo y favoritismo en licitaciones públicas y contrataciones privadas. Garantiza el <strong>interés general</strong>.
+                    </p>
+                </div>
+
+                <!-- Valor 4: Legalidad -->
+                <div class="glass-card glass-card-hover p-5 rounded-2xl space-y-3 relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/20 border border-amber-500/40 text-amber-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                        <i class="fa-solid fa-gavel"></i>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-lg font-bold text-white">4. Legalidad</h4>
+                        <span class="text-[10px] bg-amber-500/20 text-amber-300 font-bold px-2 py-0.5 rounded">Normativa</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Impide usar el "afán de eficiencia" como excusa para eludir controles procedimentales, contractuales o de ley.
+                    </p>
+                </div>
+
+                <!-- Valor 5: Diligencia -->
+                <div class="glass-card glass-card-hover p-5 rounded-2xl space-y-3 relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                        <i class="fa-solid fa-list-check"></i>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-lg font-bold text-white">5. Diligencia</h4>
+                        <span class="text-[10px] bg-emerald-500/20 text-emerald-300 font-bold px-2 py-0.5 rounded">Técnica</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Obliga a tomar decisiones fundamentadas: exige <strong>estudios previos exhaustivos</strong> y análisis de contrapartes.
+                    </p>
+                </div>
+
+                <!-- Valor 6: Responsabilidad -->
+                <div class="glass-card glass-card-hover p-5 rounded-2xl space-y-3 relative overflow-hidden group">
+                    <div class="w-12 h-12 rounded-xl bg-rose-500/20 border border-rose-500/40 text-rose-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                        <i class="fa-solid fa-clipboard-question"></i>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-lg font-bold text-white">6. Rendición de Cuentas</h4>
+                        <span class="text-[10px] bg-rose-500/20 text-rose-300 font-bold px-2 py-0.5 rounded">Control</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Desplaza el foco: no solo pregunta quién falló, sino <strong>qué controles fallaron</strong> y quién toleró el riesgo.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MINUTO 3: ARQUITECTURA DEL SISTEMA EN COLOMBIA -->
+        <section id="min3" class="scroll-mt-24">
+            <div class="flex items-center gap-3 mb-6">
+                <h3 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-sitemap text-purple-400"></i> Arquitectura del Sistema: ¿Cómo Fluye el Compliance?
+                </h3>
+            </div>
+
+            <!-- Interactive Pipeline Diagram -->
+            <div class="glass-card p-6 md:p-8 rounded-3xl relative">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4 relative z-10">
+                    
+                    <!-- Step 1 -->
+                    <div class="bg-slate-900/90 border border-rose-500/30 p-5 rounded-2xl text-center space-y-2 hover:border-rose-500 transition">
+                        <div class="w-10 h-10 mx-auto rounded-full bg-rose-500/20 text-rose-400 flex items-center justify-center font-bold text-sm">1</div>
+                        <h5 class="font-bold text-white text-sm">Valores Rectores</h5>
+                        <p class="text-[11px] text-slate-400">Integridad, Transparencia, Imparcialidad, Legalidad</p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-slate-900/90 border border-amber-500/30 p-5 rounded-2xl text-center space-y-2 hover:border-amber-500 transition">
+                        <div class="w-10 h-10 mx-auto rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-sm">2</div>
+                        <h5 class="font-bold text-white text-sm">Gobierno & Apetito</h5>
+                        <p class="text-[11px] text-slate-400">Alta Dirección, Oficial de Cumplimiento, Revisoría Fiscal</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-slate-900/90 border border-cyan-500/30 p-5 rounded-2xl text-center space-y-2 hover:border-cyan-500 transition">
+                        <div class="w-10 h-10 mx-auto rounded-full bg-cyan-500/20 text-cyan-400 flex items-center justify-center font-bold text-sm">3</div>
+                        <h5 class="font-bold text-white text-sm">Sistemas & Controles</h5>
+                        <div class="flex flex-wrap justify-center gap-1 text-[9px] font-bold">
+                            <span class="bg-cyan-950 text-cyan-300 px-1.5 py-0.5 rounded border border-cyan-800">SAGRILAFT</span>
+                            <span class="bg-cyan-950 text-cyan-300 px-1.5 py-0.5 rounded border border-cyan-800">PTEE</span>
+                            <span class="bg-cyan-950 text-cyan-300 px-1.5 py-0.5 rounded border border-cyan-800">SARLAFT</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="bg-slate-900/90 border border-emerald-500/30 p-5 rounded-2xl text-center space-y-2 hover:border-emerald-500 transition glow-emerald">
+                        <div class="w-10 h-10 mx-auto rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-sm">4</div>
+                        <h5 class="font-bold text-white text-sm">Impacto Real</h5>
+                        <p class="text-[11px] text-emerald-300 font-medium">Cero Sobornos · Confianza · Sostenibilidad</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- MINUTO 4: MECANISMOS PRÁCTICOS -->
+        <section id="min4" class="scroll-mt-24">
+            <div class="flex items-center gap-3 mb-6">
+                <h3 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-screwdriver-wrench text-amber-400"></i> Herramientas de Control Operativo
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                
+                <!-- Tool 1 -->
+                <div class="glass-card p-5 rounded-2xl border-t-2 border-t-cyan-400 space-y-2">
+                    <i class="fa-solid fa-magnifying-glass-chart text-2xl text-cyan-400"></i>
+                    <h5 class="font-bold text-white text-base">Debida Diligencia</h5>
+                    <p class="text-xs text-slate-300">Conocer al <strong>Beneficiario Final</strong> (Ley 2195) para destapar sociedades fachada o vehículos ficticios.</p>
+                </div>
+
+                <!-- Tool 2 -->
+                <div class="glass-card p-5 rounded-2xl border-t-2 border-t-emerald-400 space-y-2">
+                    <i class="fa-solid fa-shield-cat text-2xl text-emerald-400"></i>
+                    <h5 class="font-bold text-white text-base">Canales Seguros</h5>
+                    <p class="text-xs text-slate-300">Líneas éticas anónimas con <strong>protección efectiva al denunciante</strong> contra represalias.</p>
+                </div>
+
+                <!-- Tool 3 -->
+                <div class="glass-card p-5 rounded-2xl border-t-2 border-t-purple-400 space-y-2">
+                    <i class="fa-solid fa-network-wired text-2xl text-purple-400"></i>
+                    <h5 class="font-bold text-white text-base">Conflictos de Interés</h5>
+                    <p class="text-xs text-slate-300">Monitorear vínculos familiares o comerciales en directivos antes de adjudicar contratos.</p>
+                </div>
+
+                <!-- Tool 4 -->
+                <div class="glass-card p-5 rounded-2xl border-t-2 border-t-rose-400 space-y-2">
+                    <i class="fa-solid fa-triangle-exclamation text-2xl text-rose-400"></i>
+                    <h5 class="font-bold text-white text-base">Sanción Efectiva</h5>
+                    <p class="text-xs text-slate-300">Evaluación continua y sanciones disciplinarias/administrativas con consecuencias reales.</p>
+                </div>
+
+            </div>
+
+            <!-- Practical Case Highlight -->
+            <div class="mt-6 glass-card p-5 rounded-2xl border border-amber-500/30 flex flex-col sm:flex-row items-center gap-4 bg-gradient-to-r from-amber-950/30 to-slate-900">
+                <div class="p-3 bg-amber-500/20 text-amber-400 rounded-xl text-2xl">
+                    <i class="fa-solid fa-building-circle-exclamation"></i>
+                </div>
+                <div class="text-sm">
+                    <strong class="text-amber-300 block mb-1">Ejemplo Práctico de Presentación:</strong>
+                    <span class="text-slate-300">Si el proveedor crítico de un contratista estatal está controlado por un familiar de un directivo de la entidad, la respuesta no es una declaración formal de ética: es <strong>debida diligencia reforzada, verificación de precios de mercado y abstención del directivo</strong> en la decisión, todo documentado.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROTECCIÓN DE DATOS PERSONALES -->
+        <section id="datos" class="scroll-mt-24">
+            <div class="flex items-center gap-3 mb-6">
+                <h3 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-fingerprint text-blue-400"></i> El Eslabón que Suele Faltar: Datos Personales
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+
+                <!-- Data 1 -->
+                <div class="glass-card p-5 rounded-2xl border-t-2 border-t-blue-400 space-y-2">
+                    <i class="fa-solid fa-file-shield text-2xl text-blue-400"></i>
+                    <h5 class="font-bold text-white text-base">Ley 1581 de 2012</h5>
+                    <p class="text-xs text-slate-300">Régimen general de protección de datos personales, conocido como <strong>Habeas Data</strong>.</p>
+                </div>
+
+                <!-- Data 2 -->
+                <div class="glass-card p-5 rounded-2xl border-t-2 border-t-cyan-400 space-y-2">
+                    <i class="fa-solid fa-file-contract text-2xl text-cyan-400"></i>
+                    <h5 class="font-bold text-white text-base">Decreto 1377 de 2013</h5>
+                    <p class="text-xs text-slate-300">Reglamenta la <strong>autorización, los avisos de privacidad</strong> y la transferencia de datos.</p>
+                </div>
+
+                <!-- Data 3 -->
+                <div class="glass-card p-5 rounded-2xl border-t-2 border-t-purple-400 space-y-2">
+                    <i class="fa-solid fa-building-columns text-2xl text-purple-400"></i>
+                    <h5 class="font-bold text-white text-base">Superintendencia de Industria y Comercio</h5>
+                    <p class="text-xs text-slate-300">Autoridad de vigilancia y sanción en materia de protección de datos.</p>
+                </div>
+
+                <!-- Data 4 -->
+                <div class="glass-card p-5 rounded-2xl border-t-2 border-t-emerald-400 space-y-2">
+                    <i class="fa-solid fa-list-check text-2xl text-emerald-400"></i>
+                    <h5 class="font-bold text-white text-base">Principios Clave</h5>
+                    <p class="text-xs text-slate-300">Legalidad, finalidad, libertad, seguridad y confidencialidad aplicados a los datos del propio programa de ética.</p>
+                </div>
+
+            </div>
+
+            <!-- Why it matters highlight -->
+            <div class="mt-6 glass-card p-5 rounded-2xl border border-blue-500/30 flex flex-col sm:flex-row items-center gap-4 bg-gradient-to-r from-blue-950/30 to-slate-900">
+                <div class="p-3 bg-blue-500/20 text-blue-400 rounded-xl text-2xl">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <div class="text-sm">
+                    <strong class="text-blue-300 block mb-1">Por qué importa aquí:</strong>
+                    <span class="text-slate-300">La debida diligencia, el conocimiento del beneficiario final y los canales de denuncia implican <strong>tratar datos personales</strong>, muchas veces sensibles. Sin un programa de protección de datos articulado, el propio programa de compliance genera un riesgo nuevo.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- MIRADA CRÍTICA -->
+        <section id="critica" class="scroll-mt-24">
+            <div class="glass-card p-6 rounded-2xl border-l-4 border-l-rose-500 space-y-3">
+                <div class="flex items-center gap-3 text-rose-400 font-bold text-sm tracking-wide uppercase">
+                    <i class="fa-solid fa-triangle-exclamation text-xl"></i> Mirada Crítica
+                </div>
+                <p class="text-slate-300 text-sm leading-relaxed">
+                    El riesgo mayor no es normativo sino de <strong class="text-rose-300">implementación</strong>: Colombia acumula un marco denso (Ley 1778, Ley 2195, SAGRILAFT, PTEE, SARLAFT, Ley 1581) pero carece de indicadores públicos que midan la eficacia real de los programas, más allá de su existencia formal. Las pymes y las entidades territoriales, que concentran buena parte de la contratación pública, rara vez tienen capacidad para sostener estos sistemas, y la protección efectiva al denunciante —pieza central de cualquier canal ético— sigue siendo más débil en la práctica que en el diseño normativo.
+                </p>
+            </div>
+        </section>
+
+        <!-- MINUTO 5: CIERRE IMPACTANTE -->
+        <section id="min5" class="scroll-mt-24">
+            <div class="glass-card p-8 rounded-3xl border border-emerald-500/40 relative overflow-hidden text-center space-y-6 glow-emerald">
+                
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-emerald-500/20 text-emerald-400 font-bold rounded-full text-xs">
+                    <i class="fa-solid fa-flag-checkered"></i> CONCLUSIÓN CLAVE
+                </div>
+
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-white max-w-3xl mx-auto leading-tight">
+                    "Pasar del cumplimiento <span class="text-rose-400">formal (papel)</span> al cumplimiento <span class="text-emerald-400">efectivo (evidencia)</span>"
+                </h3>
+
+                <p class="text-slate-300 text-sm max-w-2xl mx-auto leading-relaxed">
+                    La corrupción encarece el gasto público y destruye la reputación privada. El verdadero Compliance demuestra con <strong>datos y auditorías</strong> que los valores protegen el patrimonio y salvan a las organizaciones de sanciones penales.
+                </p>
+
+                <div class="pt-4 border-t border-slate-800 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400">
+                    <span><i class="fa-solid fa-book-bookmark text-cyan-400 mr-1"></i> Ley 1778 / Ley 2195 / Ley 1581</span>
+                    <span><i class="fa-solid fa-check-double text-emerald-400 mr-1"></i> ISO 31000 & ISO 37301</span>
+                    <span><i class="fa-solid fa-users text-purple-400 mr-1"></i> Grupo A · Agosto 2026</span>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
